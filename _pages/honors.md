@@ -6,9 +6,15 @@ author_profile: true
 
 
 ## Academic Awards
+
+<div style="background:#f6f8fa;padding:12px 14px;border-radius:10px;margin:8px 0;">
+<strong>Feb 2026</strong> – <em>2025 Outstanding Ph.D. Student of the Mobile Intelligent Networks and Systems Laboratory</em><br>
+<strong>2025年度上海交通大学移动智能网络与系统实验室优秀博士生</strong>
+</div>
+
 <div style="background:#f6f8fa;padding:12px 14px;border-radius:10px;margin:8px 0;">
 <strong>Sep 2025</strong> – <em>Excellent PhD Student Scholarship (85th CS Education Development Fund & Yang Yuanqing Education Fund)</em><br>
-<strong>2025年度“85届计算机系教育发展基金暨杨元庆教育基金”优秀博士生奖学金</strong>
+<strong>2025年度“85届计算机系教育发展基金暨杨元庆教育基金”优秀博士生奖学金 (4 Ph.D. candidate fellows in CS)</strong>
 </div>
 
 <div style="background:#f6f8fa;padding:12px 14px;border-radius:10px;margin:8px 0;">
