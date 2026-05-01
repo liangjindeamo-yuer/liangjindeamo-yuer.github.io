@@ -14,6 +14,7 @@ I am a Ph.D student of the <a href="http://minds.geestack.com/">  Mobile Intelli
 
 # News
 
+* May 2026, my paper "Listening Through the Noise" is accepted by ICML 2026 as a spotlight paper.
 * Nov 2025, my paper Aucom is accepted by IEEE TMC.
 * Oct 2025, two papers are accepted by IEEE BIBM 2025.
 * Sep 2025, my paper MODEPTH is accepted by Siggraph Asia 2025.
