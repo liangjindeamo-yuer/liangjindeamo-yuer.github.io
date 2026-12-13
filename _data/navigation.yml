@@ -9,11 +9,14 @@
 
 main:
 
-  - title: "Honors"
-    url: /honors/  
+  - title: "About"
+    url: /
 
   - title: "Publications"
     url: /publications/
+
+  - title: "Honors"
+    url: /honors/
 
   - title: "Talks"
     url: /talks/    
