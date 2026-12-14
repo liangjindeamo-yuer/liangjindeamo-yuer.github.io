@@ -34,6 +34,10 @@ redirect_from:
       <h2>News</h2>
       <ul>
         <li>
+          <time datetime="2026-11">Nov 2026</time>
+          <span>AAAI 2027 accepted both our papers, <a href="/publications/#RASLi">RASLi</a> and <a href="/publications/#SpikingJEPA">SpikingJEPA</a>. I am the corresponding author on both.</span>
+        </li>
+        <li>
           <time datetime="2026">2026</time>
           <span><a href="/publications/#CAIM">CAIM</a> was accepted by IEEE Transactions on Networking.</span>
         </li>
