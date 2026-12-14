@@ -178,6 +178,15 @@ html[data-theme="dark"] .experience img[src$="kosmo.png"] { filter: invert(1); m
   strong:last-child { font-size: 0.9em; color: var(--muted); font-weight: 400; }
 }
 
+.pub-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  strong { color: var(--accent); }
+}
+
 .pub-controls, .pub-buttons, .pub-footer {
   display: flex;
   align-items: center;
